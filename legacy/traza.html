@@ -2391,6 +2391,9 @@ const Torneo = (() => {
   }
   init();
 
+  /* Punto de acceso solo para pruebas (fase 1). No hace nada a menos que la página defina window.__TRAZA_TEST__ antes de cargar. */
+  if (window.__TRAZA_TEST__) Object.assign(window.__TRAZA_TEST__, { layout, layoutDouble, shotSVG, setState: s => { state = s; pmap = new Map(s.participants.map(p => [p.id, p])); } });
+
   return { Engine: E, get state() { return state; }, selfTest: () => E.selfTest() };
 })();
 </script>
