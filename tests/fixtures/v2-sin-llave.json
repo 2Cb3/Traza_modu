@@ -1,0 +1,52 @@
+{
+ "app": "traza",
+ "version": 2,
+ "config": {
+  "name": "Aún sin llave",
+  "tagline": "Solo participantes",
+  "format": "single",
+  "mode": "solo",
+  "bestOf": 1,
+  "bestOfFinal": 0,
+  "thirdPlace": false,
+  "reset": true,
+  "seedText": "",
+  "seeding": "list",
+  "theme": "light"
+ },
+ "participants": [
+  {
+   "id": "p1",
+   "name": "Kestrel",
+   "tag": "",
+   "color": "#b3126b",
+   "players": [],
+   "captain": 0
+  },
+  {
+   "id": "p2",
+   "name": "Bruma",
+   "tag": "",
+   "color": "#1f6f8b",
+   "players": [],
+   "captain": 0
+  },
+  {
+   "id": "p3",
+   "name": "Vector",
+   "tag": "",
+   "color": "#d49b1e",
+   "players": [],
+   "captain": 0
+  },
+  {
+   "id": "p4",
+   "name": "Nómada",
+   "tag": "",
+   "color": "#3c5a99",
+   "players": [],
+   "captain": 0
+  }
+ ],
+ "tournament": null
+}

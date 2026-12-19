@@ -1,0 +1,594 @@
+{
+ "app": "traza",
+ "version": 2,
+ "config": {
+  "name": "Duelo de Perdedores",
+  "tagline": "Doble, terminado con reinicio",
+  "format": "double",
+  "mode": "solo",
+  "bestOf": 1,
+  "bestOfFinal": 0,
+  "thirdPlace": false,
+  "reset": true,
+  "seedText": "",
+  "seeding": "list",
+  "theme": "light"
+ },
+ "participants": [
+  {
+   "id": "p1",
+   "name": "Kestrel",
+   "tag": "",
+   "color": "#b3126b",
+   "players": [],
+   "captain": 0
+  },
+  {
+   "id": "p2",
+   "name": "Bruma",
+   "tag": "",
+   "color": "#1f6f8b",
+   "players": [],
+   "captain": 0
+  },
+  {
+   "id": "p3",
+   "name": "Vector",
+   "tag": "",
+   "color": "#d49b1e",
+   "players": [],
+   "captain": 0
+  },
+  {
+   "id": "p4",
+   "name": "Nómada",
+   "tag": "",
+   "color": "#3c5a99",
+   "players": [],
+   "captain": 0
+  },
+  {
+   "id": "p5",
+   "name": "Halcón",
+   "tag": "",
+   "color": "#4e8b3a",
+   "players": [],
+   "captain": 0
+  }
+ ],
+ "tournament": {
+  "format": "double",
+  "size": 8,
+  "rounds": 3,
+  "entrants": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5"
+  ],
+  "bestOf": 1,
+  "bestOfFinal": 0,
+  "thirdPlace": false,
+  "reset": true,
+  "matches": [
+   {
+    "id": "w0m0",
+    "kind": "wb",
+    "round": 0,
+    "index": 0,
+    "code": "A1",
+    "src": [
+     {
+      "type": "seed",
+      "seed": 1
+     },
+     {
+      "type": "seed",
+      "seed": 8
+     }
+    ],
+    "next": {
+     "match": "w1m0",
+     "slot": 0
+    },
+    "nextL": {
+     "match": "l0m0",
+     "slot": 0
+    },
+    "p": [
+     "p1",
+     null
+    ],
+    "result": null,
+    "winner": "p1",
+    "loser": null,
+    "bye": true,
+    "dead": false
+   },
+   {
+    "id": "w0m1",
+    "kind": "wb",
+    "round": 0,
+    "index": 1,
+    "code": "A2",
+    "src": [
+     {
+      "type": "seed",
+      "seed": 4
+     },
+     {
+      "type": "seed",
+      "seed": 5
+     }
+    ],
+    "next": {
+     "match": "w1m0",
+     "slot": 1
+    },
+    "nextL": {
+     "match": "l0m0",
+     "slot": 1
+    },
+    "p": [
+     "p4",
+     "p5"
+    ],
+    "result": {
+     "a": 1,
+     "b": 0,
+     "pa": "p4",
+     "pb": "p5"
+    },
+    "winner": "p4",
+    "loser": "p5",
+    "bye": false,
+    "dead": false
+   },
+   {
+    "id": "w0m2",
+    "kind": "wb",
+    "round": 0,
+    "index": 2,
+    "code": "A3",
+    "src": [
+     {
+      "type": "seed",
+      "seed": 2
+     },
+     {
+      "type": "seed",
+      "seed": 7
+     }
+    ],
+    "next": {
+     "match": "w1m1",
+     "slot": 0
+    },
+    "nextL": {
+     "match": "l0m1",
+     "slot": 0
+    },
+    "p": [
+     "p2",
+     null
+    ],
+    "result": null,
+    "winner": "p2",
+    "loser": null,
+    "bye": true,
+    "dead": false
+   },
+   {
+    "id": "w0m3",
+    "kind": "wb",
+    "round": 0,
+    "index": 3,
+    "code": "A4",
+    "src": [
+     {
+      "type": "seed",
+      "seed": 3
+     },
+     {
+      "type": "seed",
+      "seed": 6
+     }
+    ],
+    "next": {
+     "match": "w1m1",
+     "slot": 1
+    },
+    "nextL": {
+     "match": "l0m1",
+     "slot": 1
+    },
+    "p": [
+     "p3",
+     null
+    ],
+    "result": null,
+    "winner": "p3",
+    "loser": null,
+    "bye": true,
+    "dead": false
+   },
+   {
+    "id": "w1m0",
+    "kind": "wb",
+    "round": 1,
+    "index": 0,
+    "code": "B1",
+    "src": [
+     {
+      "type": "winner",
+      "match": "w0m0"
+     },
+     {
+      "type": "winner",
+      "match": "w0m1"
+     }
+    ],
+    "next": {
+     "match": "w2m0",
+     "slot": 0
+    },
+    "nextL": {
+     "match": "l1m1",
+     "slot": 1
+    },
+    "p": [
+     "p1",
+     "p4"
+    ],
+    "result": {
+     "a": 1,
+     "b": 0,
+     "pa": "p1",
+     "pb": "p4"
+    },
+    "winner": "p1",
+    "loser": "p4",
+    "bye": false,
+    "dead": false
+   },
+   {
+    "id": "w1m1",
+    "kind": "wb",
+    "round": 1,
+    "index": 1,
+    "code": "B2",
+    "src": [
+     {
+      "type": "winner",
+      "match": "w0m2"
+     },
+     {
+      "type": "winner",
+      "match": "w0m3"
+     }
+    ],
+    "next": {
+     "match": "w2m0",
+     "slot": 1
+    },
+    "nextL": {
+     "match": "l1m0",
+     "slot": 1
+    },
+    "p": [
+     "p2",
+     "p3"
+    ],
+    "result": {
+     "a": 1,
+     "b": 0,
+     "pa": "p2",
+     "pb": "p3"
+    },
+    "winner": "p2",
+    "loser": "p3",
+    "bye": false,
+    "dead": false
+   },
+   {
+    "id": "w2m0",
+    "kind": "wb",
+    "round": 2,
+    "index": 0,
+    "code": "C1",
+    "src": [
+     {
+      "type": "winner",
+      "match": "w1m0"
+     },
+     {
+      "type": "winner",
+      "match": "w1m1"
+     }
+    ],
+    "next": {
+     "match": "gf",
+     "slot": 0
+    },
+    "nextL": {
+     "match": "l3m0",
+     "slot": 1
+    },
+    "p": [
+     "p1",
+     "p2"
+    ],
+    "result": {
+     "a": 1,
+     "b": 0,
+     "pa": "p1",
+     "pb": "p2"
+    },
+    "winner": "p1",
+    "loser": "p2",
+    "bye": false,
+    "dead": false
+   },
+   {
+    "id": "l0m0",
+    "kind": "lb",
+    "round": 0,
+    "index": 0,
+    "code": "P1",
+    "src": [
+     {
+      "type": "loser",
+      "match": "w0m0"
+     },
+     {
+      "type": "loser",
+      "match": "w0m1"
+     }
+    ],
+    "next": {
+     "match": "l1m0",
+     "slot": 0
+    },
+    "p": [
+     null,
+     "p5"
+    ],
+    "result": null,
+    "winner": "p5",
+    "loser": null,
+    "bye": true,
+    "dead": false
+   },
+   {
+    "id": "l0m1",
+    "kind": "lb",
+    "round": 0,
+    "index": 1,
+    "code": "P2",
+    "src": [
+     {
+      "type": "loser",
+      "match": "w0m2"
+     },
+     {
+      "type": "loser",
+      "match": "w0m3"
+     }
+    ],
+    "next": {
+     "match": "l1m1",
+     "slot": 0
+    },
+    "p": [
+     null,
+     null
+    ],
+    "result": null,
+    "winner": null,
+    "loser": null,
+    "bye": false,
+    "dead": true
+   },
+   {
+    "id": "l1m0",
+    "kind": "lb",
+    "round": 1,
+    "index": 0,
+    "code": "P3",
+    "src": [
+     {
+      "type": "winner",
+      "match": "l0m0"
+     },
+     {
+      "type": "loser",
+      "match": "w1m1"
+     }
+    ],
+    "next": {
+     "match": "l2m0",
+     "slot": 0
+    },
+    "p": [
+     "p5",
+     "p3"
+    ],
+    "result": {
+     "a": 0,
+     "b": 1,
+     "pa": "p5",
+     "pb": "p3"
+    },
+    "winner": "p3",
+    "loser": "p5",
+    "bye": false,
+    "dead": false
+   },
+   {
+    "id": "l1m1",
+    "kind": "lb",
+    "round": 1,
+    "index": 1,
+    "code": "P4",
+    "src": [
+     {
+      "type": "winner",
+      "match": "l0m1"
+     },
+     {
+      "type": "loser",
+      "match": "w1m0"
+     }
+    ],
+    "next": {
+     "match": "l2m0",
+     "slot": 1
+    },
+    "p": [
+     null,
+     "p4"
+    ],
+    "result": null,
+    "winner": "p4",
+    "loser": null,
+    "bye": true,
+    "dead": false
+   },
+   {
+    "id": "l2m0",
+    "kind": "lb",
+    "round": 2,
+    "index": 0,
+    "code": "P5",
+    "src": [
+     {
+      "type": "winner",
+      "match": "l1m0"
+     },
+     {
+      "type": "winner",
+      "match": "l1m1"
+     }
+    ],
+    "next": {
+     "match": "l3m0",
+     "slot": 0
+    },
+    "p": [
+     "p3",
+     "p4"
+    ],
+    "result": {
+     "a": 0,
+     "b": 1,
+     "pa": "p3",
+     "pb": "p4"
+    },
+    "winner": "p4",
+    "loser": "p3",
+    "bye": false,
+    "dead": false
+   },
+   {
+    "id": "l3m0",
+    "kind": "lb",
+    "round": 3,
+    "index": 0,
+    "code": "P6",
+    "src": [
+     {
+      "type": "winner",
+      "match": "l2m0"
+     },
+     {
+      "type": "loser",
+      "match": "w2m0"
+     }
+    ],
+    "next": {
+     "match": "gf",
+     "slot": 1
+    },
+    "p": [
+     "p4",
+     "p2"
+    ],
+    "result": {
+     "a": 0,
+     "b": 1,
+     "pa": "p4",
+     "pb": "p2"
+    },
+    "winner": "p2",
+    "loser": "p4",
+    "bye": false,
+    "dead": false
+   },
+   {
+    "id": "gf",
+    "kind": "gf",
+    "round": 0,
+    "index": 0,
+    "code": "GF",
+    "src": [
+     {
+      "type": "winner",
+      "match": "w2m0"
+     },
+     {
+      "type": "winner",
+      "match": "l3m0"
+     }
+    ],
+    "next": null,
+    "p": [
+     "p1",
+     "p2"
+    ],
+    "result": {
+     "a": 0,
+     "b": 1,
+     "pa": "p1",
+     "pb": "p2"
+    },
+    "winner": "p2",
+    "loser": "p1",
+    "bye": false,
+    "dead": false
+   },
+   {
+    "id": "gfr",
+    "kind": "gfr",
+    "round": 0,
+    "index": 1,
+    "code": "GF2",
+    "src": [
+     {
+      "type": "loser",
+      "match": "gf"
+     },
+     {
+      "type": "winner",
+      "match": "gf"
+     }
+    ],
+    "next": null,
+    "p": [
+     "p1",
+     "p2"
+    ],
+    "result": {
+     "a": 1,
+     "b": 0,
+     "pa": "p1",
+     "pb": "p2"
+    },
+    "winner": "p1",
+    "loser": "p2",
+    "bye": false,
+    "dead": false
+   }
+  ]
+ }
+}

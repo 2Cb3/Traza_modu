@@ -1,0 +1,363 @@
+{
+ "app": "traza",
+ "version": 2,
+ "config": {
+  "name": "Liga de Equipos",
+  "tagline": "Simple, terminado",
+  "format": "single",
+  "mode": "teams",
+  "bestOf": 1,
+  "bestOfFinal": 0,
+  "thirdPlace": false,
+  "reset": true,
+  "seedText": "",
+  "seeding": "list",
+  "theme": "dark"
+ },
+ "participants": [
+  {
+   "id": "p1",
+   "name": "Cota Norte",
+   "tag": "CN",
+   "color": "#b3126b",
+   "players": [
+    "Ana",
+    "Luis",
+    "Marta"
+   ],
+   "captain": 1
+  },
+  {
+   "id": "p2",
+   "name": "Meridiano",
+   "tag": "MER",
+   "color": "#1f6f8b",
+   "players": [
+    "Eva",
+    "Leo"
+   ],
+   "captain": 1
+  },
+  {
+   "id": "p3",
+   "name": "Azimut",
+   "tag": "AZI",
+   "color": "#d49b1e",
+   "players": [
+    "Iván",
+    "Noa",
+    "Pía"
+   ],
+   "captain": 1
+  },
+  {
+   "id": "p4",
+   "name": "Isobara",
+   "tag": "ISO",
+   "color": "#3c5a99",
+   "players": [
+    "Raúl"
+   ],
+   "captain": 0
+  },
+  {
+   "id": "p5",
+   "name": "Rumbo Sur",
+   "tag": "RS",
+   "color": "#4e8b3a",
+   "players": [
+    "Sara",
+    "Tomás"
+   ],
+   "captain": 1
+  },
+  {
+   "id": "p6",
+   "name": "Delta",
+   "tag": "DEL",
+   "color": "#7a4e9b",
+   "players": [
+    "Ugo",
+    "Vera"
+   ],
+   "captain": 1
+  },
+  {
+   "id": "p7",
+   "name": "Brújula",
+   "tag": "BRU",
+   "color": "#c2571a",
+   "players": [
+    "Wendy",
+    "Xavi"
+   ],
+   "captain": 1
+  },
+  {
+   "id": "p8",
+   "name": "Paralelo 28",
+   "tag": "P2",
+   "color": "#2f8f83",
+   "players": [
+    "Yara",
+    "Zoe"
+   ],
+   "captain": 1
+  }
+ ],
+ "tournament": {
+  "format": "single",
+  "size": 8,
+  "rounds": 3,
+  "entrants": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "p6",
+   "p7",
+   "p8"
+  ],
+  "bestOf": 1,
+  "bestOfFinal": 0,
+  "thirdPlace": false,
+  "matches": [
+   {
+    "id": "r0m0",
+    "kind": "main",
+    "round": 0,
+    "index": 0,
+    "code": "A1",
+    "src": [
+     {
+      "type": "seed",
+      "seed": 1
+     },
+     {
+      "type": "seed",
+      "seed": 8
+     }
+    ],
+    "next": {
+     "match": "r1m0",
+     "slot": 0
+    },
+    "p": [
+     "p1",
+     "p8"
+    ],
+    "result": {
+     "a": 0,
+     "b": 1,
+     "pa": "p1",
+     "pb": "p8"
+    },
+    "winner": "p8",
+    "loser": "p1",
+    "bye": false
+   },
+   {
+    "id": "r0m1",
+    "kind": "main",
+    "round": 0,
+    "index": 1,
+    "code": "A2",
+    "src": [
+     {
+      "type": "seed",
+      "seed": 4
+     },
+     {
+      "type": "seed",
+      "seed": 5
+     }
+    ],
+    "next": {
+     "match": "r1m0",
+     "slot": 1
+    },
+    "p": [
+     "p4",
+     "p5"
+    ],
+    "result": {
+     "a": 0,
+     "b": 1,
+     "pa": "p4",
+     "pb": "p5"
+    },
+    "winner": "p5",
+    "loser": "p4",
+    "bye": false
+   },
+   {
+    "id": "r0m2",
+    "kind": "main",
+    "round": 0,
+    "index": 2,
+    "code": "A3",
+    "src": [
+     {
+      "type": "seed",
+      "seed": 2
+     },
+     {
+      "type": "seed",
+      "seed": 7
+     }
+    ],
+    "next": {
+     "match": "r1m1",
+     "slot": 0
+    },
+    "p": [
+     "p2",
+     "p7"
+    ],
+    "result": {
+     "a": 0,
+     "b": 1,
+     "pa": "p2",
+     "pb": "p7"
+    },
+    "winner": "p7",
+    "loser": "p2",
+    "bye": false
+   },
+   {
+    "id": "r0m3",
+    "kind": "main",
+    "round": 0,
+    "index": 3,
+    "code": "A4",
+    "src": [
+     {
+      "type": "seed",
+      "seed": 3
+     },
+     {
+      "type": "seed",
+      "seed": 6
+     }
+    ],
+    "next": {
+     "match": "r1m1",
+     "slot": 1
+    },
+    "p": [
+     "p3",
+     "p6"
+    ],
+    "result": {
+     "a": 0,
+     "b": 1,
+     "pa": "p3",
+     "pb": "p6"
+    },
+    "winner": "p6",
+    "loser": "p3",
+    "bye": false
+   },
+   {
+    "id": "r1m0",
+    "kind": "main",
+    "round": 1,
+    "index": 0,
+    "code": "B1",
+    "src": [
+     {
+      "type": "winner",
+      "match": "r0m0"
+     },
+     {
+      "type": "winner",
+      "match": "r0m1"
+     }
+    ],
+    "next": {
+     "match": "r2m0",
+     "slot": 0
+    },
+    "p": [
+     "p8",
+     "p5"
+    ],
+    "result": {
+     "a": 1,
+     "b": 0,
+     "pa": "p8",
+     "pb": "p5"
+    },
+    "winner": "p8",
+    "loser": "p5",
+    "bye": false
+   },
+   {
+    "id": "r1m1",
+    "kind": "main",
+    "round": 1,
+    "index": 1,
+    "code": "B2",
+    "src": [
+     {
+      "type": "winner",
+      "match": "r0m2"
+     },
+     {
+      "type": "winner",
+      "match": "r0m3"
+     }
+    ],
+    "next": {
+     "match": "r2m0",
+     "slot": 1
+    },
+    "p": [
+     "p7",
+     "p6"
+    ],
+    "result": {
+     "a": 1,
+     "b": 0,
+     "pa": "p7",
+     "pb": "p6"
+    },
+    "winner": "p7",
+    "loser": "p6",
+    "bye": false
+   },
+   {
+    "id": "r2m0",
+    "kind": "main",
+    "round": 2,
+    "index": 0,
+    "code": "C1",
+    "src": [
+     {
+      "type": "winner",
+      "match": "r1m0"
+     },
+     {
+      "type": "winner",
+      "match": "r1m1"
+     }
+    ],
+    "next": null,
+    "p": [
+     "p8",
+     "p7"
+    ],
+    "result": {
+     "a": 0,
+     "b": 1,
+     "pa": "p8",
+     "pb": "p7"
+    },
+    "winner": "p7",
+    "loser": "p8",
+    "bye": false
+   }
+  ]
+ }
+}
